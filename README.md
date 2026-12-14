@@ -74,11 +74,21 @@ AMEE (Avoiding Mass Extinctions Engine, also styled Avoidance of Mass Extinction
 
 Everything profiled for AMEE is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/amee/](https://apis.io/providers/amee/)** — or go straight to one of the APIs or properties below.
 
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Security (1)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [AMEE Domain Security](https://apis.io/security/amee/amee-domain-security/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
-- [Website](https://amee.com)
+- [GitHub](https://github.com/AMEE)
 
 ## API Evangelist rating
 
